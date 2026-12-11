@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 豆间 启动屏主徽标 · V2 2026-12-10
+     几何与色值逐字复用现有 App 图标 ic_bead_launcher.xml（108×108 viewport），仅外框加 28 圆角用于纸色底展示。
+     tile #52745A · bead-cream #FAE9CA · bead-clay #E5A67D · 拼豆外径 r16、孔径 r6、中心 (36,36)(72,36)(36,72)(72,72) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="豆间">
+  <title>豆间</title>
+  <rect id="Mark_Tile" width="108" height="108" rx="28" fill="#52745A"/>
+  <path id="Mark_Bead_Cream" fill="#FAE9CA" fill-rule="evenodd" d="M36,20a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M36,30a6,6 0,1 1,0 12a6,6 0,1 1,0 -12M72,56a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M72,66a6,6 0,1 1,0 12a6,6 0,1 1,0 -12"/>
+  <path id="Mark_Bead_Clay" fill="#E5A67D" fill-rule="evenodd" d="M72,20a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M72,30a6,6 0,1 1,0 12a6,6 0,1 1,0 -12M36,56a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M36,66a6,6 0,1 1,0 12a6,6 0,1 1,0 -12"/>
+</svg>
