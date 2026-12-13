@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="手机号注册登录一体页">
+  <title>手机号注册登录一体页</title>
+  <defs>
+    <pattern id="Pegboard" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.3" fill="#ECEAE3"/>
+    </pattern>
+  </defs>
+
+  <g font-family="Noto Sans SC, PingFang SC, sans-serif">
+    <!-- 背景层：豆仓未登录页（承接上下文） -->
+    <g id="Backdrop_Page">
+      <rect x="0" y="0" width="390" height="844" fill="#F8F6F0"/>
+      <rect x="0" y="0" width="390" height="96" fill="#FFFDF8"/>
+      <rect x="0" y="0" width="390" height="96" fill="url(#Pegboard)"/>
+      <path d="M0 95.5H390" stroke="#DDDCD4" stroke-width="1"/>
+      <circle cx="34" cy="62" r="17.5" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+      <svg x="25" y="53" width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M4 22v-4a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v4" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <text x="64" y="68" fill="#192D43" font-size="18" font-weight="600">豆仓</text>
+      <!-- 状态栏 -->
+      <text x="24" y="22" fill="#192D43" font-size="12" font-weight="600">9:41</text>
+      <svg x="305" y="10" width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <path d="M3 8a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0M9 16a4 4 0 0 1 6 0M12 20h.01" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <svg x="334" y="10" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M3 7h17v10H3zM22 10v4M6 10h11v4H6z" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </g>
+
+    <!-- 半透明遮罩（V2 统一墨蓝 34%） -->
+    <rect id="Scrim" x="0" y="0" width="390" height="844" fill="#192D43" opacity="0.34"/>
+
+    <!-- V2 手机号登录底部弹层（高度固定 428px，零重排） -->
+    <g id="LoginPhoneSheet" data-name="LoginPhoneSheet">
+      <path d="M0 436A20 20 0 0 1 20 416H370A20 20 0 0 1 390 436V844H0Z" fill="#FFFDF8"/>
+      <!-- 顶部抓手 -->
+      <rect x="175" y="426" width="40" height="4" rx="2" fill="#DDDCD4"/>
+
+      <!-- 弹层标题与关闭按钮 -->
+      <text x="20" y="466" fill="#192D43" font-size="18" font-weight="600" text-anchor="start">手机号登录</text>
+      <svg x="348" y="450" width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M6 6l12 12M18 6 6 18" stroke="#596675" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <!-- 手机号输入框（+86 前缀；keyboardType="phone-pad" autoComplete="tel"） -->
+      <g id="Input_Phone" data-name="Input_Phone">
+        <rect x="20.5" y="494.5" width="349" height="47" rx="10" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+        <text x="34" y="523.5" fill="#192D43" font-size="15" font-weight="600" text-anchor="start">+86</text>
+        <line x1="72.5" y1="506" x2="72.5" y2="530" stroke="#DDDCD4" stroke-width="1"/>
+        <text id="PhoneInputText" x="85" y="523.5" fill="#8C97A4" font-size="15" font-weight="400" text-anchor="start">请输入手机号</text>
+      </g>
+
+      <!-- 可选本机号快捷填入槽位（固定占位 50px，仅读到 SIM/系统候选时显示，隐藏不引起重排） -->
+      <g id="QuickFill_Slot" data-name="QuickFill_Slot">
+        <g id="QuickFill_Pill" data-name="QuickFill_Pill">
+          <rect x="20.5" y="552.5" width="196" height="29" rx="14.5" fill="#E2EDE6" stroke="#CDE0D4" stroke-width="1"/>
+          <svg x="30" y="560" width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <rect x="6" y="2.5" width="12" height="19" rx="2.5" stroke="#285B48" stroke-width="1.8"/>
+            <path d="M10.5 18h3" stroke="#285B48" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <text id="QuickFillText" x="49" y="571" fill="#285B48" font-size="12" font-weight="500" text-anchor="start">使用本机号 138****8000</text>
+        </g>
+      </g>
+
+      <!-- 6 位验证码输入行 + 获取验证码按钮 -->
+      <g id="Input_VerifyCode" data-name="Input_VerifyCode">
+        <rect x="20.5" y="592.5" width="223" height="47" rx="10" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+        <text id="VerifyCodeText" x="34" y="621.5" fill="#8C97A4" font-size="15" font-weight="400" text-anchor="start">请输入 6 位验证码</text>
+        <!-- 获取验证码按钮（固定宽度 116px，切至 59s 倒计时态零重排） -->
+        <rect id="Btn_GetCode_Rect" x="253.5" y="592.5" width="116" height="47" rx="10" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+        <text id="Btn_GetCode_Text" x="311.5" y="621" fill="#192D43" font-size="14" font-weight="500" text-anchor="middle">获取验证码</text>
+      </g>
+
+      <!-- 唯一一行合规提示 -->
+      <text id="AutoRegisterNotice" x="20" y="666" fill="#596675" font-size="12" font-weight="400" text-anchor="start">未注册手机号登录后将自动注册</text>
+
+      <!-- 底部高亮主按钮：登录 -->
+      <g id="Btn_Login" data-name="Btn_Login">
+        <rect x="20" y="692" width="350" height="48" rx="12" fill="#F17459"/>
+        <text x="195" y="721.5" fill="#FFFDF8" font-size="15" font-weight="600" text-anchor="middle">登录</text>
+      </g>
+
+      <!-- 底部安全区指示条 -->
+      <rect x="135" y="826" width="120" height="4" rx="2" fill="#DDDCD4"/>
+    </g>
+  </g>
+</svg>
