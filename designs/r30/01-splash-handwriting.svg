@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="豆间启动页 · 手写竖排">
+  <title>豆间启动页 · 手写竖排</title>
+  <defs>
+    <!-- 豆板圆点微光：以徽标中心 (195, 232) 为圆心，径向渐隐，不铺满整页 -->
+    <pattern id="SplashDots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="translate(3 4)">
+      <circle cx="6" cy="6" r="1.3" fill="#ECEAE3"/>
+    </pattern>
+    <radialGradient id="HaloMaskGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="SplashDotHalo">
+      <circle cx="195" cy="232" r="176" fill="url(#HaloMaskGrad)"/>
+    </mask>
+  </defs>
+
+  <!-- 暖米纸背景 -->
+  <rect id="Canvas_Paper" x="0" y="0" width="390" height="844" fill="#F8F6F0"/>
+
+  <!-- 洞洞板圆点光晕层（仅围绕徽标，不铺满整屏） -->
+  <rect id="Splash_Pegboard" x="15" y="52" width="360" height="360" fill="url(#SplashDots)" mask="url(#SplashDotHalo)"/>
+
+  <!-- 豆间品牌徽标（108×108, rx28，严格复用既有图标几何与色值） -->
+  <g id="Splash_Mark" transform="translate(141, 178)">
+    <rect width="108" height="108" rx="28" fill="#52745A"/>
+    <path fill="#FAE9CA" fill-rule="evenodd" d="M36,20a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M36,30a6,6 0,1 1,0 12a6,6 0,1 1,0 -12M72,56a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M72,66a6,6 0,1 1,0 12a6,6 0,1 1,0 -12"/>
+    <path fill="#E5A67D" fill-rule="evenodd" d="M72,20a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M72,30a6,6 0,1 1,0 12a6,6 0,1 1,0 -12M36,56a16,16 0,1 1,0 32a16,16 0,1 1,0 -32M36,66a6,6 0,1 1,0 12a6,6 0,1 1,0 -12"/>
+  </g>
+
+  <!-- 品牌名 -->
+  <text id="Splash_Wordmark" x="197" y="324" fill="#192D43" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="24" font-weight="600" letter-spacing="4" text-anchor="middle">豆间</text>
+
+  <!-- 手账信笺竖排细引导线（极浅纸纹装饰，增强呼吸感与错落节奏） -->
+  <g id="Handwriting_Guides" stroke="#E8E4DA" stroke-width="0.9" stroke-dasharray="2 5" opacity="0.9">
+    <line x1="252" y1="382" x2="252" y2="574"/>
+    <line x1="195" y1="414" x2="195" y2="664"/>
+    <line x1="138" y1="458" x2="138" y2="698"/>
+  </g>
+
+  <!-- 非横向排版：三列错落阶梯竖排手写体（传统右起竖排阅读节奏：放慢节奏 / 享受指尖拼豆 / 的宁静时光） -->
+  <g id="Splash_Handwriting_Copy" font-family="'LXGW WenKai', 'Kaiti SC', 'STKaiti', 'KaiTi', 'BiauKai', cursive" fill="#192D43" text-anchor="middle">
+    <!-- 右列（起笔最高）：放慢节奏 -->
+    <g id="Col_Right" font-size="23" opacity="0.94">
+      <text x="252" y="408" transform="rotate(-1.2 252 408)">放</text>
+      <text x="251" y="446" transform="rotate(0.8 251 446)">慢</text>
+      <text x="253" y="484" transform="rotate(-0.9 253 484)">节</text>
+      <text x="252" y="522" transform="rotate(1.1 252 522)">奏</text>
+      <!-- 珊瑚色手工小顿点（代替生硬标点，呼应豆间拼豆颗粒） -->
+      <circle cx="252" cy="548" r="2.6" fill="#F17459"/>
+    </g>
+
+    <!-- 中列（下沉 32px）：享受指尖拼豆 -->
+    <g id="Col_Center" font-size="23" opacity="0.96">
+      <text x="195" y="440" transform="rotate(0.7 195 440)">享</text>
+      <text x="196" y="478" transform="rotate(-1.1 196 478)">受</text>
+      <text x="194" y="516" transform="rotate(0.9 194 516)">指</text>
+      <text x="195" y="554" transform="rotate(-0.6 195 554)">尖</text>
+      <text x="196" y="592" transform="rotate(1.2 196 592)">拼</text>
+      <text x="195" y="630" transform="rotate(-0.8 195 630)">豆</text>
+    </g>
+
+    <!-- 左列（下沉 76px，收尾留白）：的宁静时光 + 朱红小印 -->
+    <g id="Col_Left" font-size="23" opacity="0.92">
+      <text x="138" y="484" transform="rotate(-0.8 138 484)">的</text>
+      <text x="139" y="522" transform="rotate(1.0 139 522)">宁</text>
+      <text x="137" y="560" transform="rotate(-1.0 137 560)">静</text>
+      <text x="138" y="598" transform="rotate(0.6 138 598)">时</text>
+      <text x="139" y="636" transform="rotate(-0.7 139 636)">光</text>
+      <!-- 极简珊瑚色豆印（手工落款） -->
+      <g id="Craft_Seal" transform="translate(129, 658)">
+        <rect x="0.5" y="0.5" width="17" height="17" rx="4" fill="none" stroke="#F17459" stroke-width="1.2"/>
+        <circle cx="6" cy="6" r="2.1" fill="#F17459"/>
+        <circle cx="12" cy="6" r="2.1" fill="none" stroke="#F17459" stroke-width="1.1"/>
+        <circle cx="6" cy="12" r="2.1" fill="none" stroke="#F17459" stroke-width="1.1"/>
+        <circle cx="12" cy="12" r="2.1" fill="#F17459"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 系统状态栏 -->
+  <g id="System_StatusBar" font-family="Noto Sans SC, PingFang SC, sans-serif">
+    <text x="24" y="22" fill="#192D43" font-size="12" font-weight="600" text-anchor="start">9:41</text>
+    <svg x="305" y="10" width="16" height="16" viewBox="0 0 24 24" fill="none">
+      <path d="M3 8a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0M9 16a4 4 0 0 1 6 0M12 20h.01" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <svg x="334" y="10" width="20" height="20" viewBox="0 0 24 24" fill="none">
+      <path d="M3 7h17v10H3zM22 10v4M6 10h11v4H6z" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </g>
+</svg>

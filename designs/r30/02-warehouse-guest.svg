@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="豆仓 · 未登录空状态">
+  <title>豆仓 · 未登录空状态</title>
+  <defs>
+    <pattern id="Pegboard" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.3" fill="#ECEAE3"/>
+    </pattern>
+  </defs>
+
+  <g font-family="Noto Sans SC, PingFang SC, sans-serif">
+    <!-- 纸色底 -->
+    <rect x="0" y="0" width="390" height="844" fill="#F8F6F0"/>
+
+    <!-- 顶栏（仅保留头像入口 + 标题「豆仓」，完全不展示任何库存数值、色号或筛选条） -->
+    <g id="TopBar" data-name="TopBar">
+      <rect x="0" y="0" width="390" height="96" fill="#FFFDF8"/>
+      <rect x="0" y="0" width="390" height="96" fill="url(#Pegboard)"/>
+      <path d="M0 95.5H390" stroke="#DDDCD4" stroke-width="1"/>
+      <!-- 左侧头像 -->
+      <circle cx="34" cy="62" r="17.5" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+      <svg x="25" y="53" width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M4 22v-4a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v4" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <!-- 标题「豆仓」 -->
+      <text x="64" y="68" fill="#192D43" font-size="18" font-weight="600" text-anchor="start">豆仓</text>
+    </g>
+
+    <!-- 居中未登录空状态（无库存数值、无多余解释小字） -->
+    <g id="GuestEmptyState" data-name="GuestEmptyState">
+      <!-- V2 统一空态豆板插画（108×108, rx20） -->
+      <g id="Illustration_WarehouseGuest" transform="translate(141, 314)">
+        <rect x="0.5" y="0.5" width="107" height="107" rx="20" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+        <!-- 6×6 洞洞板点阵 -->
+        <g fill="#ECEAE3">
+          <circle cx="20" cy="20" r="1.4"/><circle cx="33.6" cy="20" r="1.4"/><circle cx="47.2" cy="20" r="1.4"/><circle cx="60.8" cy="20" r="1.4"/><circle cx="74.4" cy="20" r="1.4"/><circle cx="88" cy="20" r="1.4"/>
+          <circle cx="20" cy="33.6" r="1.4"/><circle cx="33.6" cy="33.6" r="1.4"/><circle cx="47.2" cy="33.6" r="1.4"/><circle cx="60.8" cy="33.6" r="1.4"/><circle cx="74.4" cy="33.6" r="1.4"/><circle cx="88" cy="33.6" r="1.4"/>
+          <circle cx="20" cy="47.2" r="1.4"/><circle cx="33.6" cy="47.2" r="1.4"/><circle cx="47.2" cy="47.2" r="1.4"/><circle cx="60.8" cy="47.2" r="1.4"/><circle cx="74.4" cy="47.2" r="1.4"/><circle cx="88" cy="47.2" r="1.4"/>
+          <circle cx="20" cy="60.8" r="1.4"/><circle cx="33.6" cy="60.8" r="1.4"/><circle cx="47.2" cy="60.8" r="1.4"/><circle cx="60.8" cy="60.8" r="1.4"/><circle cx="74.4" cy="60.8" r="1.4"/><circle cx="88" cy="60.8" r="1.4"/>
+          <circle cx="20" cy="74.4" r="1.4"/><circle cx="33.6" cy="74.4" r="1.4"/><circle cx="47.2" cy="74.4" r="1.4"/><circle cx="60.8" cy="74.4" r="1.4"/><circle cx="74.4" cy="74.4" r="1.4"/><circle cx="88" cy="74.4" r="1.4"/>
+          <circle cx="20" cy="88" r="1.4"/><circle cx="33.6" cy="88" r="1.4"/><circle cx="47.2" cy="88" r="1.4"/><circle cx="60.8" cy="88" r="1.4"/><circle cx="74.4" cy="88" r="1.4"/><circle cx="88" cy="88" r="1.4"/>
+        </g>
+        <!-- 四颗暖色拼豆颗粒，呼应豆仓秩序感 -->
+        <circle cx="33.6" cy="47.2" r="5.2" fill="#E5A67D"/>
+        <circle cx="33.6" cy="47.2" r="2" fill="#FFFDF8"/>
+        <circle cx="47.2" cy="47.2" r="5.2" fill="#F17459"/>
+        <circle cx="47.2" cy="47.2" r="2" fill="#FFFDF8"/>
+        <circle cx="60.8" cy="47.2" r="5.2" fill="#52745A"/>
+        <circle cx="60.8" cy="47.2" r="2" fill="#FFFDF8"/>
+        <circle cx="47.2" cy="60.8" r="5.2" fill="#FAE9CA"/>
+        <circle cx="47.2" cy="60.8" r="2" fill="#FFFDF8"/>
+        <!-- 右下角锁/账号角标 -->
+        <circle cx="88" cy="88" r="16" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+        <svg x="79" y="79" width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z" stroke="#192D43" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </g>
+
+      <!-- 极简标题 -->
+      <text x="195" y="458" fill="#192D43" font-size="17" font-weight="600" text-anchor="middle">登录后查看豆仓</text>
+
+      <!-- V2 墨蓝实底主按钮 -->
+      <g id="PrimaryCTA" data-name="PrimaryCTA">
+        <rect x="111" y="484" width="168" height="46" rx="12" fill="#192D43"/>
+        <text x="195" y="512.5" fill="#FFFDF8" font-size="15" font-weight="600" text-anchor="middle">立即登录</text>
+      </g>
+    </g>
+
+    <!-- 系统状态栏 -->
+    <g id="System_StatusBar" data-name="System_StatusBar">
+      <text x="24" y="22" fill="#192D43" font-size="12" font-weight="600" text-anchor="start">9:41</text>
+      <svg x="305" y="10" width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <path d="M3 8a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0M9 16a4 4 0 0 1 6 0M12 20h.01" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <svg x="334" y="10" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M3 7h17v10H3zM22 10v4M6 10h11v4H6z" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </g>
+
+    <!-- V2 统一底部导航栏（豆仓高亮） -->
+    <g id="Navigation_Bottom" data-name="Navigation_Bottom">
+      <rect x="0" y="768" width="390" height="76" fill="#FFFDF8"/>
+      <path d="M0 768.5H390" fill="none" stroke="#DDDCD4" stroke-width="1"/>
+      <!-- 图纸 -->
+      <svg x="67" y="780" width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6" stroke="#596675" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <text x="78" y="815" fill="#596675" font-size="11" font-weight="400" text-anchor="middle">图纸</text>
+      <!-- 中央珊瑚色加号 -->
+      <g id="Navigation_Add" data-name="Navigation_Add">
+        <rect x="167" y="740" width="56" height="56" rx="16" fill="#F8F6F0"/>
+        <rect x="171" y="744" width="48" height="48" rx="12" fill="#F17459"/>
+        <svg x="183" y="756" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 4v16M4 12h16" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </g>
+      <!-- 豆仓高亮 -->
+      <svg x="301" y="780" width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M3 8 12 3l9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <text x="312" y="815" fill="#192D43" font-size="11" font-weight="600" text-anchor="middle">豆仓</text>
+      <rect x="306" y="829" width="12" height="2" rx="1" fill="#192D43"/>
+    </g>
+  </g>
+</svg>

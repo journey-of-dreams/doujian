@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="首页底部加号弹出导入选择框">
+  <title>首页底部加号弹出导入选择框</title>
+  <defs>
+    <pattern id="Pegboard" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.3" fill="#ECEAE3"/>
+    </pattern>
+  </defs>
+
+  <g font-family="Noto Sans SC, PingFang SC, sans-serif">
+    <!-- 背景层：V2 首页工作台 + 作品墙 -->
+    <g id="Backdrop_Home">
+      <rect x="0" y="0" width="390" height="844" fill="#F8F6F0"/>
+      <!-- 顶部工作台区 -->
+      <path d="M0 0H390V264A24 24 0 0 1 366 288H24A24 24 0 0 1 0 264Z" fill="#FFFDF8"/>
+      <path d="M0 0H390V264A24 24 0 0 1 366 288H24A24 24 0 0 1 0 264Z" fill="url(#Pegboard)"/>
+      <path d="M0 264A24 24 0 0 0 24 288H366A24 24 0 0 0 390 264" fill="none" stroke="#DDDCD4"/>
+      <!-- 状态栏 -->
+      <text x="24" y="22" fill="#192D43" font-size="12" font-weight="600">9:41</text>
+      <svg x="305" y="10" width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <path d="M3 8a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0M9 16a4 4 0 0 1 6 0M12 20h.01" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <svg x="334" y="10" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M3 7h17v10H3zM22 10v4M6 10h11v4H6z" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <!-- 顶栏工具 -->
+      <circle cx="34" cy="62" r="17.5" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <svg x="25" y="53" width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M4 22v-4a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v4" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <rect x="222" y="44" width="106" height="36" rx="18" fill="#E2EDE6"/>
+      <svg x="236" y="54" width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <path d="M11 3v18l7-6-12-9m0 12L18 8l-7-5" stroke="#285B48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <text x="258" y="67" fill="#285B48" font-size="13" font-weight="500">连接设备</text>
+      <circle cx="356" cy="62" r="17.5" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <svg x="346" y="52" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM20 20l-4.8-4.8" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <!-- 正在拼卡 -->
+      <rect x="16.5" y="96.5" width="123" height="167" rx="16" fill="#F8F6F0" stroke="#DDDCD4"/>
+      <!-- 简洁像素预览占位 -->
+      <g transform="translate(46, 132)">
+        <rect x="0" y="0" width="64" height="96" rx="8" fill="#FFFDF8" stroke="#ECEAE3"/>
+        <rect x="14" y="16" width="36" height="28" rx="4" fill="#2C2C2C"/>
+        <rect x="18" y="34" width="28" height="20" rx="4" fill="#FFE4D6"/>
+        <rect x="16" y="56" width="32" height="24" rx="4" fill="#54A7E9"/>
+      </g>
+      <circle cx="159" cy="111" r="3" fill="#285B48"/>
+      <text x="168" y="115" fill="#285B48" font-size="12" font-weight="500">正在拼</text>
+      <text x="156" y="146" fill="#192D43" font-size="22" font-weight="600">玄古</text>
+      <text x="156" y="168" fill="#596675" font-size="12">189×100 · 70色</text>
+      <text x="156" y="194" fill="#192D43" font-size="12" font-weight="500">第 2 区</text>
+      <text x="374" y="194" fill="#596675" font-size="12" text-anchor="end">已完成 1/4 区</text>
+      <rect x="156" y="203" width="50" height="8" rx="4" fill="#285B48"/>
+      <rect x="212.75" y="203.75" width="48.5" height="6.5" rx="3.25" fill="#FFFDF8" stroke="#F17459" stroke-width="1.5"/>
+      <rect x="268" y="203" width="50" height="8" rx="4" fill="#ECEAE3"/>
+      <rect x="324" y="203" width="50" height="8" rx="4" fill="#ECEAE3"/>
+      <rect x="156" y="222" width="218" height="42" rx="12" fill="#192D43"/>
+      <text x="265" y="248" fill="#FFFDF8" font-size="15" font-weight="600" text-anchor="middle">继续拼豆</text>
+      <!-- 目录与作品墙略影 -->
+      <text x="16" y="322" fill="#192D43" font-size="15" font-weight="600">目录</text>
+      <text x="50" y="322" fill="#596675" font-size="13" font-weight="500">3</text>
+      <rect x="16.5" y="338.5" width="112" height="54" rx="12" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <text x="30" y="362" fill="#192D43" font-size="13" font-weight="500">动漫角色</text>
+      <text x="30" y="380" fill="#596675" font-size="11">8 张</text>
+      <rect x="138.5" y="338.5" width="112" height="54" rx="12" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <text x="152" y="362" fill="#192D43" font-size="13" font-weight="500">萌宠挂件</text>
+      <text x="152" y="380" fill="#596675" font-size="11">5 张</text>
+      <rect x="260.5" y="338.5" width="112" height="54" rx="12" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <text x="274" y="362" fill="#192D43" font-size="13" font-weight="500">植物花卉</text>
+      <text x="274" y="380" fill="#596675" font-size="11">4 张</text>
+      <text x="16" y="428" fill="#192D43" font-size="15" font-weight="600">全部图纸</text>
+      <rect x="16.5" y="444.5" width="173" height="170" rx="14" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <rect x="200.5" y="444.5" width="173" height="170" rx="14" fill="#FFFDF8" stroke="#DDDCD4"/>
+    </g>
+
+    <!-- 半透明遮罩 -->
+    <rect id="Scrim" x="0" y="0" width="390" height="844" fill="#192D43" opacity="0.34"/>
+
+    <!-- 底部导入选择框（圆角 Sheet，克制两项，极简文案） -->
+    <g id="ImportMethodSheet" data-name="ImportMethodSheet">
+      <path d="M0 618A20 20 0 0 1 20 598H370A20 20 0 0 1 390 618V844H0Z" fill="#FFFDF8"/>
+      <!-- 抓手 -->
+      <rect x="175" y="608" width="40" height="4" rx="2" fill="#DDDCD4"/>
+
+      <!-- 选项 1：链接提取（支持小红书、抖音） -->
+      <g id="Option_LinkExtract" data-name="Option_LinkExtract">
+        <rect x="16.5" y="632.5" width="357" height="72" rx="14" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+        <!-- 图标底块 -->
+        <rect x="30" y="646" width="44" height="44" rx="12" fill="#FDF0EC"/>
+        <svg x="41" y="657" width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.2 4.72M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07l1.62-1.62" stroke="#F17459" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <text x="88" y="665" fill="#192D43" font-size="15" font-weight="600" text-anchor="start">链接提取</text>
+        <text x="88" y="685" fill="#596675" font-size="12" font-weight="400" text-anchor="start">支持小红书、抖音</text>
+        <svg x="340" y="659" width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M9 6l6 6-6 6" stroke="#596675" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </g>
+
+      <!-- 选项 2：相册上传（无多余解释小字） -->
+      <g id="Option_AlbumUpload" data-name="Option_AlbumUpload">
+        <rect x="16.5" y="716.5" width="357" height="68" rx="14" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+        <rect x="30" y="728" width="44" height="44" rx="12" fill="#E2EDE6"/>
+        <svg x="41" y="739" width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#285B48" stroke-width="1.8"/>
+          <circle cx="8.5" cy="10" r="1.5" fill="#285B48"/>
+          <path d="M21 15l-4.5-4.5L9 18" stroke="#285B48" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <text x="88" y="756" fill="#192D43" font-size="15" font-weight="600" text-anchor="start">相册上传</text>
+        <svg x="340" y="741" width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M9 6l6 6-6 6" stroke="#596675" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </g>
+
+      <!-- 底部安全区指示条 -->
+      <rect x="135" y="826" width="120" height="4" rx="2" fill="#DDDCD4"/>
+    </g>
+  </g>
+</svg>

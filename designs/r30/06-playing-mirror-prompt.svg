@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="首次进入开始拼豆 · 镜像引导弹窗与顶栏镜像标识">
+  <title>首次进入开始拼豆 · 镜像引导弹窗与顶栏镜像标识</title>
+  <defs>
+    <pattern id="Pegboard" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.3" fill="#ECEAE3"/>
+    </pattern>
+  </defs>
+
+  <g font-family="Noto Sans SC, PingFang SC, sans-serif">
+    <!-- 背景层：真实 V2 正在拼豆界面（playing.svg 风格 + 顶栏新增常驻镜像标识胶囊） -->
+    <g id="PlayingBackdrop" data-name="PlayingBackdrop">
+      <rect x="0" y="0" width="390" height="844" fill="#F8F6F0"/>
+
+      <!-- 顶栏（含新增固定宽度镜像状态胶囊，零重排） -->
+      <g id="TopBar" data-name="TopBar">
+        <svg x="14" y="50" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M15 4 7 12l8 8" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <text x="48" y="62" fill="#192D43" font-size="17" font-weight="600" text-anchor="start">玄古</text>
+        <text x="48" y="79" fill="#596675" font-size="11" font-weight="400" text-anchor="start">189×100 · 70色</text>
+
+        <!-- 新增常驻镜像标识胶囊（固定宽 74px，与「已连接」胶囊间距 8px；未镜像浅灰描边 / 镜像已开珊瑚描边） -->
+        <g id="MirrorStatusPill" data-name="MirrorStatusPill">
+          <rect x="198.5" y="48.5" width="73" height="27" rx="13.5" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+          <!-- 简洁镜像图标 -->
+          <svg x="206" y="55" width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3v18M8 7l-5 5 5 5V7zM16 7l5 5-5 5V7z" stroke="#596675" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <text x="223" y="66" fill="#596675" font-size="11" font-weight="500" text-anchor="start">未镜像</text>
+        </g>
+
+        <!-- 连接状态胶囊 -->
+        <g id="BleStatusPill">
+          <rect x="280" y="46" width="94" height="32" rx="16" fill="#E2EDE6"/>
+          <circle cx="296" cy="62" r="3" fill="#285B48"/>
+          <svg x="304" y="53" width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M11 3v18l7-6-12-9m0 12L18 8l-7-5" stroke="#285B48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <text x="324" y="67" fill="#285B48" font-size="13" font-weight="500" text-anchor="start">已连接</text>
+        </g>
+      </g>
+
+      <!-- 分区进度条 -->
+      <g id="PartitionStrip" data-name="PartitionStrip">
+        <rect x="16.5" y="90.5" width="357" height="53" rx="12" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+        <rect x="28" y="103" width="78" height="8" rx="4" fill="#285B48"/>
+        <text x="28" y="130" fill="#285B48" font-size="11" font-weight="400">第1区 已拼</text>
+        <rect x="112.75" y="103.75" width="76.5" height="6.5" rx="3.25" fill="#FFFDF8" stroke="#F17459" stroke-width="1.5"/>
+        <text x="112" y="130" fill="#192D43" font-size="11" font-weight="600">第2区 当前</text>
+        <rect x="196" y="103" width="78" height="8" rx="4" fill="#ECEAE3"/>
+        <text x="196" y="130" fill="#596675" font-size="11" font-weight="400">第3区</text>
+        <rect x="280" y="103" width="78" height="8" rx="4" fill="#ECEAE3"/>
+        <text x="280" y="130" fill="#596675" font-size="11" font-weight="400">第4区</text>
+      </g>
+
+      <!-- 洞洞板拼豆画布 -->
+      <rect x="0" y="152" width="390" height="410" fill="url(#Pegboard)"/>
+      <g id="PlayingBoardPreview" transform="translate(86, 168)">
+        <rect x="0" y="0" width="218" height="378" rx="6" fill="#FFFDF8" stroke="#DDDCD4"/>
+        <!-- 4 分区网格示意 -->
+        <rect x="0" y="0" width="109" height="189" fill="#F8F6F0" opacity="0.65"/>
+        <rect x="0" y="189" width="109" height="189" fill="#F8F6F0" opacity="0.82"/>
+        <rect x="109" y="189" width="109" height="189" fill="#F8F6F0" opacity="0.82"/>
+        <!-- 当前分区珊瑚描边高亮 -->
+        <rect x="109.75" y="0.75" width="107.5" height="187.5" fill="none" stroke="#F17459" stroke-width="1.5"/>
+        <!-- 像素色块示意 -->
+        <g shape-rendering="crispEdges">
+          <rect x="128" y="42" width="44" height="36" fill="#2C2C2C" opacity="0.45"/>
+          <rect x="120" y="78" width="58" height="34" fill="#FFE4D6" opacity="0.55"/>
+          <rect x="124" y="112" width="52" height="48" fill="#54A7E9"/>
+          <rect x="136" y="124" width="28" height="24" fill="#3977CC"/>
+        </g>
+      </g>
+
+      <!-- 本区点亮状态行 -->
+      <text x="16" y="618" fill="#192D43" font-size="13" font-weight="500">板上已点亮 C6 · 本区 95 格</text>
+
+      <!-- 用色色块行 -->
+      <g id="ColorSwatches">
+        <rect x="16" y="644" width="40" height="40" rx="4" fill="#2C2C2C"/>
+        <text x="36" y="660" fill="#FFFFFF" font-size="11" font-weight="500" text-anchor="middle">H6</text>
+        <text x="36" y="676" fill="#FFFFFF" font-size="9.5" text-anchor="middle">124</text>
+        <rect x="60" y="644" width="40" height="40" rx="4" fill="#FFE4D6"/>
+        <text x="80" y="660" fill="#192D43" font-size="11" font-weight="500" text-anchor="middle">G18</text>
+        <text x="80" y="676" fill="#192D43" font-size="9.5" text-anchor="middle">62</text>
+        <rect x="104" y="642" width="44" height="44" rx="6" fill="none" stroke="#192D43" stroke-width="1.5"/>
+        <rect x="106" y="644" width="40" height="40" rx="4" fill="#54A7E9"/>
+        <text x="126" y="660" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">C6</text>
+        <text x="126" y="676" fill="#FFFFFF" font-size="9.5" text-anchor="middle">95</text>
+        <rect x="150" y="644" width="40" height="40" rx="4" fill="#3977CC"/>
+        <text x="170" y="660" fill="#FFFFFF" font-size="11" font-weight="500" text-anchor="middle">C7</text>
+        <text x="170" y="676" fill="#FFFFFF" font-size="9.5" text-anchor="middle">77</text>
+        <rect x="194" y="644" width="40" height="40" rx="4" fill="#3DBBE3"/>
+        <text x="214" y="660" fill="#192D43" font-size="11" font-weight="500" text-anchor="middle">C10</text>
+        <text x="214" y="676" fill="#192D43" font-size="9.5" text-anchor="middle">5</text>
+        <rect x="238" y="644" width="40" height="40" rx="4" fill="#1E334E"/>
+        <text x="258" y="660" fill="#FFFFFF" font-size="11" font-weight="500" text-anchor="middle">C12</text>
+        <text x="258" y="676" fill="#FFFFFF" font-size="9.5" text-anchor="middle">3</text>
+        <rect x="282" y="644" width="40" height="40" rx="4" fill="#CDE7FE"/>
+        <text x="302" y="660" fill="#192D43" font-size="11" font-weight="500" text-anchor="middle">C13</text>
+        <text x="302" y="676" fill="#192D43" font-size="9.5" text-anchor="middle">10</text>
+        <rect x="326" y="644" width="40" height="40" rx="4" fill="#1858A2"/>
+        <text x="346" y="660" fill="#FFFFFF" font-size="11" font-weight="500" text-anchor="middle">C16</text>
+        <text x="346" y="676" fill="#FFFFFF" font-size="9.5" text-anchor="middle">22</text>
+      </g>
+
+      <text x="16" y="716" fill="#596675" font-size="12">C6 · 本区 95 粒 · 豆仓 1,500</text>
+      <svg x="268" y="704" width="14" height="14" viewBox="0 0 24 24" fill="none">
+        <path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3" stroke="#596675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <text x="374" y="716" fill="#596675" font-size="12" text-anchor="end">本区库存已锁定</text>
+
+      <!-- 底栏操作 -->
+      <g id="BottomActionBar">
+        <rect x="0" y="768" width="390" height="76" fill="#FFFDF8"/>
+        <path d="M0 768.5H390" stroke="#DDDCD4" stroke-width="1"/>
+        <rect x="16.5" y="776.5" width="172" height="45" rx="12" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+        <text x="102.5" y="804.4" fill="#192D43" font-size="15" font-weight="500" text-anchor="middle">切换分区</text>
+        <rect x="201" y="776" width="173" height="46" rx="12" fill="#192D43"/>
+        <text x="287.5" y="804.4" fill="#FFFDF8" font-size="15" font-weight="600" text-anchor="middle">记录出库</text>
+      </g>
+
+      <!-- 状态栏 -->
+      <g id="System_StatusBar">
+        <text x="24" y="22" fill="#192D43" font-size="12" font-weight="600">9:41</text>
+        <svg x="305" y="10" width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <path d="M3 8a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0M9 16a4 4 0 0 1 6 0M12 20h.01" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg x="334" y="10" width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M3 7h17v10H3zM22 10v4M6 10h11v4H6z" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </g>
+    </g>
+
+    <!-- 半透明遮罩（顶栏镜像标识清晰可见，同时聚焦居中弹窗） -->
+    <rect id="Scrim" x="0" y="0" width="390" height="844" fill="#192D43" opacity="0.34"/>
+
+    <!-- 前景居中弹窗：首次进入开始拼豆镜像引导 -->
+    <g id="MirrorPromptDialog" data-name="MirrorPromptDialog">
+      <rect x="24" y="284" width="342" height="248" rx="16" fill="#FFFDF8"/>
+
+      <!-- 标题（图标 + 极简标题，无多余解释小字） -->
+      <svg x="44" y="310" width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M12 3v18M8 7l-5 5 5 5V7zM16 7l5 5-5 5V7z" stroke="#192D43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <text x="74" y="327" fill="#192D43" font-size="17" font-weight="600" text-anchor="start">是否开启镜像？</text>
+
+      <!-- 多选框 1：以后不提示 -->
+      <g id="Checkbox_DontAskAgain" data-name="Checkbox_DontAskAgain">
+        <rect x="44.75" y="358.75" width="18.5" height="18.5" rx="5" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1.5"/>
+        <text x="74" y="373" fill="#192D43" font-size="14" font-weight="400" text-anchor="start">以后不提示</text>
+      </g>
+
+      <!-- 多选框 2：以后默认开启镜像 -->
+      <g id="Checkbox_DefaultMirror" data-name="Checkbox_DefaultMirror">
+        <rect x="44.75" y="398.75" width="18.5" height="18.5" rx="5" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1.5"/>
+        <text x="74" y="413" fill="#192D43" font-size="14" font-weight="400" text-anchor="start">以后默认开启镜像</text>
+      </g>
+
+      <!-- 底部双按钮：左侧次按钮「不镜像」，右侧珊瑚高亮主按钮「镜像」 -->
+      <g id="DialogActions" data-name="DialogActions">
+        <rect x="44.5" y="458.5" width="144" height="45" rx="12" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+        <text x="116.5" y="486.4" fill="#192D43" font-size="15" font-weight="500" text-anchor="middle">不镜像</text>
+
+        <rect x="201" y="458" width="145" height="46" rx="12" fill="#F17459"/>
+        <text x="273.5" y="486.4" fill="#192D43" font-size="15" font-weight="600" text-anchor="middle">镜像</text>
+      </g>
+    </g>
+  </g>
+</svg>
