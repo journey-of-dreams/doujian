@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="链接提取底部弹窗 · 从小红书提取图片">
+  <title>链接提取底部弹窗 · 从小红书提取图片</title>
+  <defs>
+    <pattern id="Pegboard" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.3" fill="#ECEAE3"/>
+    </pattern>
+    <pattern id="MiniGrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#ECEAE3" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+
+  <g font-family="Noto Sans SC, PingFang SC, sans-serif">
+    <!-- 背景层：V2 首页工作台 -->
+    <g id="Backdrop_Home">
+      <rect x="0" y="0" width="390" height="844" fill="#F8F6F0"/>
+      <path d="M0 0H390V264A24 24 0 0 1 366 288H24A24 24 0 0 1 0 264Z" fill="#FFFDF8"/>
+      <path d="M0 0H390V264A24 24 0 0 1 366 288H24A24 24 0 0 1 0 264Z" fill="url(#Pegboard)"/>
+      <path d="M0 264A24 24 0 0 0 24 288H366A24 24 0 0 0 390 264" fill="none" stroke="#DDDCD4"/>
+      <!-- 状态栏 -->
+      <text x="24" y="22" fill="#192D43" font-size="12" font-weight="600">9:41</text>
+      <svg x="305" y="10" width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <path d="M3 8a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0M9 16a4 4 0 0 1 6 0M12 20h.01" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <svg x="334" y="10" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M3 7h17v10H3zM22 10v4M6 10h11v4H6z" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <!-- 顶栏工具 -->
+      <circle cx="34" cy="62" r="17.5" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <svg x="25" y="53" width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M4 22v-4a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v4" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <rect x="222" y="44" width="106" height="36" rx="18" fill="#E2EDE6"/>
+      <svg x="236" y="54" width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <path d="M11 3v18l7-6-12-9m0 12L18 8l-7-5" stroke="#285B48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <text x="258" y="67" fill="#285B48" font-size="13" font-weight="500">连接设备</text>
+      <circle cx="356" cy="62" r="17.5" fill="#FFFDF8" stroke="#DDDCD4"/>
+      <svg x="346" y="52" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM20 20l-4.8-4.8" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <!-- 正在拼卡顶部露头 -->
+      <rect x="16.5" y="96.5" width="123" height="167" rx="16" fill="#F8F6F0" stroke="#DDDCD4"/>
+      <circle cx="159" cy="111" r="3" fill="#285B48"/>
+      <text x="168" y="115" fill="#285B48" font-size="12" font-weight="500">正在拼</text>
+      <text x="156" y="146" fill="#192D43" font-size="22" font-weight="600">玄古</text>
+    </g>
+
+    <!-- 半透明遮罩（V2 统一墨蓝 34%） -->
+    <rect id="Scrim" x="0" y="0" width="390" height="844" fill="#192D43" opacity="0.34"/>
+
+    <!-- 统一底部弹出「链接提取」Sheet（顶部来源标题 + 置顶输入框 + 下方双列选图网格） -->
+    <g id="LinkExtractSheet" data-name="LinkExtractSheet">
+      <path d="M0 176A20 20 0 0 1 20 156H370A20 20 0 0 1 390 176V844H0Z" fill="#FFFDF8"/>
+      <!-- 顶部收起手柄 -->
+      <rect x="175" y="166" width="40" height="4" rx="2" fill="#DDDCD4"/>
+
+      <!-- 标题栏：清晰展示图片来源 -->
+      <text id="SheetTitle" x="16" y="204" fill="#192D43" font-size="17" font-weight="600" text-anchor="start">从小红书提取图片</text>
+      <svg x="352" y="187" width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M6 6l12 12M18 6 6 18" stroke="#596675" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <!-- 置顶链接输入栏（固定在弹窗最上方：链接输入 + 一键粘贴 + 珊瑚色提取按钮） -->
+      <g id="TopLinkInputBar" data-name="TopLinkInputBar">
+        <rect x="16.5" y="222.5" width="280" height="43" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+        <text id="LinkInputText" x="28" y="248.5" fill="#192D43" font-size="13" font-weight="400" text-anchor="start">68 复制打开小红书【拼豆图纸】...</text>
+
+        <!-- 一键粘贴剪贴板按钮 -->
+        <g id="Btn_PasteClipboard" data-name="Btn_PasteClipboard">
+          <rect x="234.5" y="230.5" width="54" height="27" rx="7" fill="#FFFDF8" stroke="#DDDCD4" stroke-width="1"/>
+          <svg x="242" y="238" width="12" height="12" viewBox="0 0 24 24" fill="none">
+            <rect x="8" y="4" width="8" height="4" rx="1" stroke="#192D43" stroke-width="1.8"/>
+            <path d="M8 6H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2" stroke="#192D43" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <text x="257" y="248" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">粘贴</text>
+        </g>
+
+        <!-- 珊瑚色提取按钮 -->
+        <g id="Btn_Extract" data-name="Btn_Extract">
+          <rect x="305" y="222" width="69" height="44" rx="12" fill="#F17459"/>
+          <text x="339.5" y="249" fill="#192D43" font-size="14" font-weight="600" text-anchor="middle">提取</text>
+        </g>
+      </g>
+
+      <!-- 输入栏与选图网格细分隔线 -->
+      <path d="M16 280.5H374" stroke="#ECEAE3" stroke-width="1"/>
+
+      <!-- 双列纯图片缩略图网格（过滤视频，无多选复选框、无批量按钮；单击即直接导入确认范围） -->
+      <g id="GalleryGrid" data-name="GalleryGrid">
+        <!-- 图 1：橘猫头像 -->
+        <g id="Thumb_1" transform="translate(16, 292)">
+          <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="url(#MiniGrid)"/>
+          <g transform="translate(46, 35)" shape-rendering="crispEdges">
+            <rect x="8" y="0" width="16" height="16" fill="#F4A261"/>
+            <rect x="56" y="0" width="16" height="16" fill="#F4A261"/>
+            <rect x="8" y="16" width="64" height="56" fill="#F4A261"/>
+            <rect x="16" y="40" width="48" height="24" fill="#FFF3E0"/>
+            <rect x="24" y="32" width="8" height="8" fill="#192D43"/>
+            <rect x="48" y="32" width="8" height="8" fill="#192D43"/>
+            <rect x="36" y="44" width="8" height="6" fill="#F17459"/>
+          </g>
+          <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 1</text>
+          <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1080</text>
+        </g>
+
+        <!-- 图 2：郁金香 -->
+        <g id="Thumb_2" transform="translate(201, 292)">
+          <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="url(#MiniGrid)"/>
+          <g transform="translate(54, 28)" shape-rendering="crispEdges">
+            <rect x="16" y="0" width="10" height="20" fill="#F17459"/>
+            <rect x="38" y="0" width="10" height="20" fill="#F17459"/>
+            <rect x="26" y="8" width="12" height="24" fill="#F48A72"/>
+            <rect x="16" y="16" width="32" height="26" fill="#F17459"/>
+            <rect x="28" y="42" width="8" height="44" fill="#52745A"/>
+            <rect x="12" y="56" width="16" height="12" fill="#6E9A78"/>
+            <rect x="36" y="62" width="16" height="12" fill="#6E9A78"/>
+          </g>
+          <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 2</text>
+          <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1440</text>
+        </g>
+
+        <!-- 图 3：小蓝鲸 -->
+        <g id="Thumb_3" transform="translate(16, 466)">
+          <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="url(#MiniGrid)"/>
+          <g transform="translate(38, 43)" shape-rendering="crispEdges">
+            <rect x="24" y="0" width="8" height="16" fill="#7CC4F5"/>
+            <rect x="16" y="0" width="8" height="8" fill="#7CC4F5"/>
+            <rect x="32" y="0" width="8" height="8" fill="#7CC4F5"/>
+            <rect x="8" y="20" width="64" height="36" fill="#54A7E9"/>
+            <rect x="72" y="28" width="16" height="20" fill="#54A7E9"/>
+            <rect x="80" y="18" width="12" height="12" fill="#3977CC"/>
+            <rect x="8" y="44" width="56" height="12" fill="#E3F2FD"/>
+            <rect x="20" y="34" width="8" height="8" fill="#192D43"/>
+          </g>
+          <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 3</text>
+          <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1200×900</text>
+        </g>
+
+        <!-- 图 4：红蘑菇 -->
+        <g id="Thumb_4" transform="translate(201, 466)">
+          <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="url(#MiniGrid)"/>
+          <g transform="translate(46, 31)" shape-rendering="crispEdges">
+            <rect x="16" y="0" width="48" height="16" fill="#E65A4F"/>
+            <rect x="4" y="16" width="72" height="28" fill="#E65A4F"/>
+            <rect x="16" y="16" width="12" height="12" fill="#FFFDF8"/>
+            <rect x="50" y="20" width="12" height="12" fill="#FFFDF8"/>
+            <rect x="34" y="6" width="10" height="10" fill="#FFFDF8"/>
+            <rect x="22" y="44" width="36" height="36" fill="#FAE9CA"/>
+            <rect x="30" y="54" width="6" height="8" fill="#192D43"/>
+            <rect x="44" y="54" width="6" height="8" fill="#192D43"/>
+          </g>
+          <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 4</text>
+          <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1080</text>
+        </g>
+
+        <!-- 图 5：星星挂件 -->
+        <g id="Thumb_5" transform="translate(16, 640)">
+          <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="url(#MiniGrid)"/>
+          <g transform="translate(46, 32)" shape-rendering="crispEdges">
+            <rect x="32" y="0" width="16" height="18" fill="#FFDA45"/>
+            <rect x="22" y="18" width="36" height="16" fill="#FFDA45"/>
+            <rect x="4" y="28" width="72" height="18" fill="#FFDA45"/>
+            <rect x="16" y="46" width="48" height="16" fill="#FEAC4C"/>
+            <rect x="10" y="62" width="22" height="16" fill="#FEAC4C"/>
+            <rect x="48" y="62" width="22" height="16" fill="#FEAC4C"/>
+            <rect x="28" y="34" width="6" height="8" fill="#192D43"/>
+            <rect x="46" y="34" width="6" height="8" fill="#192D43"/>
+          </g>
+          <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 5</text>
+          <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1080</text>
+        </g>
+
+        <!-- 图 6：草莓 -->
+        <g id="Thumb_6" transform="translate(201, 640)">
+          <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
+          <rect x="10" y="10" width="153" height="122" rx="8" fill="url(#MiniGrid)"/>
+          <g transform="translate(50, 33)" shape-rendering="crispEdges">
+            <rect x="24" y="0" width="24" height="10" fill="#52745A"/>
+            <rect x="16" y="10" width="40" height="10" fill="#5BAE5B"/>
+            <rect x="8" y="20" width="56" height="26" fill="#FD543D"/>
+            <rect x="14" y="46" width="44" height="18" fill="#FD543D"/>
+            <rect x="24" y="64" width="24" height="12" fill="#FD543D"/>
+            <rect x="20" y="30" width="6" height="6" fill="#FFF365"/>
+            <rect x="44" y="30" width="6" height="6" fill="#FFF365"/>
+            <rect x="32" y="46" width="6" height="6" fill="#FFF365"/>
+          </g>
+          <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 6</text>
+          <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1350</text>
+        </g>
+      </g>
+
+      <!-- 底部安全区指示条 -->
+      <rect x="135" y="826" width="120" height="4" rx="2" fill="#DDDCD4"/>
+    </g>
+  </g>
+</svg>
