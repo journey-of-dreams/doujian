@@ -7,6 +7,9 @@
     <pattern id="MiniGrid" width="8" height="8" patternUnits="userSpaceOnUse">
       <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#ECEAE3" stroke-width="0.6"/>
     </pattern>
+    <clipPath id="GalleryClip">
+      <rect x="0" y="281" width="390" height="471"/>
+    </clipPath>
   </defs>
 
   <g font-family="Noto Sans SC, PingFang SC, sans-serif">
@@ -48,7 +51,7 @@
     <!-- 半透明遮罩（V2 统一墨蓝 34%） -->
     <rect id="Scrim" x="0" y="0" width="390" height="844" fill="#192D43" opacity="0.34"/>
 
-    <!-- 统一底部弹出「链接提取」Sheet（顶部来源标题 + 置顶输入框 + 下方双列选图网格） -->
+    <!-- 统一底部弹出「链接提取」Sheet（顶部来源标题 + 置顶输入框 + 双列单选选图网格 + 吸底确认导入栏） -->
     <g id="LinkExtractSheet" data-name="LinkExtractSheet">
       <path d="M0 176A20 20 0 0 1 20 156H370A20 20 0 0 1 390 176V844H0Z" fill="#FFFDF8"/>
       <!-- 顶部收起手柄 -->
@@ -85,11 +88,11 @@
       <!-- 输入栏与选图网格细分隔线 -->
       <path d="M16 280.5H374" stroke="#ECEAE3" stroke-width="1"/>
 
-      <!-- 双列纯图片缩略图网格（过滤视频，无多选复选框、无批量按钮；单击即直接导入确认范围） -->
-      <g id="GalleryGrid" data-name="GalleryGrid">
-        <!-- 图 1：橘猫头像 -->
+      <!-- 双列纯图片缩略图网格（过滤视频；右上角 24×24 圆形单选控件，单击切换唯一选中项，再点底部「导入所选图纸」确认） -->
+      <g id="GalleryGrid" data-name="GalleryGrid" clip-path="url(#GalleryClip)">
+        <!-- 图 1：橘猫头像（选中态：2.5px 珊瑚描边 + 右上角珊瑚实心圆白勾 + 底部轻暖「已选 · 图 1」标签） -->
         <g id="Thumb_1" transform="translate(16, 292)">
-          <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
+          <rect x="1.25" y="1.25" width="170.5" height="159.5" rx="12" fill="#FDF0EC" stroke="#F17459" stroke-width="2.5"/>
           <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
           <rect x="10" y="10" width="153" height="122" rx="8" fill="url(#MiniGrid)"/>
           <g transform="translate(46, 35)" shape-rendering="crispEdges">
@@ -101,11 +104,18 @@
             <rect x="48" y="32" width="8" height="8" fill="#192D43"/>
             <rect x="36" y="44" width="8" height="6" fill="#F17459"/>
           </g>
-          <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 1</text>
+          <!-- 右上角 24×24 圆形单选徽章（选中态：珊瑚实心圆 + 白色勾选） -->
+          <g id="Radio_1">
+            <circle cx="145" cy="28" r="12" fill="#F17459"/>
+            <path d="M139.5 28.2l3.5 3.6 7.5-7.6" fill="none" stroke="#FFFDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <!-- 底部轻暖已选标签 -->
+          <rect x="10" y="137" width="66" height="19" rx="9.5" fill="#FDE4DC"/>
+          <text x="43" y="150" fill="#C84B31" font-size="10.5" font-weight="600" text-anchor="middle">已选 · 图 1</text>
           <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1080</text>
         </g>
 
-        <!-- 图 2：郁金香 -->
+        <!-- 图 2：郁金香（未选中态：细描边 + 右上角半透明深色底白色空心圆圈） -->
         <g id="Thumb_2" transform="translate(201, 292)">
           <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
           <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
@@ -119,11 +129,16 @@
             <rect x="12" y="56" width="16" height="12" fill="#6E9A78"/>
             <rect x="36" y="62" width="16" height="12" fill="#6E9A78"/>
           </g>
+          <!-- 右上角 24×24 圆形单选徽章（未选中态：半透明深色底 + 1.5px 白色空心圆圈） -->
+          <g id="Radio_2">
+            <circle cx="145" cy="28" r="12" fill="#192D43" fill-opacity="0.36"/>
+            <circle cx="145" cy="28" r="9.5" fill="none" stroke="#FFFDF8" stroke-width="1.5"/>
+          </g>
           <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 2</text>
           <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1440</text>
         </g>
 
-        <!-- 图 3：小蓝鲸 -->
+        <!-- 图 3：小蓝鲸（未选中态） -->
         <g id="Thumb_3" transform="translate(16, 466)">
           <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
           <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
@@ -138,11 +153,15 @@
             <rect x="8" y="44" width="56" height="12" fill="#E3F2FD"/>
             <rect x="20" y="34" width="8" height="8" fill="#192D43"/>
           </g>
+          <g id="Radio_3">
+            <circle cx="145" cy="28" r="12" fill="#192D43" fill-opacity="0.36"/>
+            <circle cx="145" cy="28" r="9.5" fill="none" stroke="#FFFDF8" stroke-width="1.5"/>
+          </g>
           <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 3</text>
           <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1200×900</text>
         </g>
 
-        <!-- 图 4：红蘑菇 -->
+        <!-- 图 4：红蘑菇（未选中态） -->
         <g id="Thumb_4" transform="translate(201, 466)">
           <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
           <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
@@ -157,11 +176,15 @@
             <rect x="30" y="54" width="6" height="8" fill="#192D43"/>
             <rect x="44" y="54" width="6" height="8" fill="#192D43"/>
           </g>
+          <g id="Radio_4">
+            <circle cx="145" cy="28" r="12" fill="#192D43" fill-opacity="0.36"/>
+            <circle cx="145" cy="28" r="9.5" fill="none" stroke="#FFFDF8" stroke-width="1.5"/>
+          </g>
           <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 4</text>
           <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1080</text>
         </g>
 
-        <!-- 图 5：星星挂件 -->
+        <!-- 图 5：星星挂件（未选中态，可向下滚动露头） -->
         <g id="Thumb_5" transform="translate(16, 640)">
           <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
           <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
@@ -176,11 +199,15 @@
             <rect x="28" y="34" width="6" height="8" fill="#192D43"/>
             <rect x="46" y="34" width="6" height="8" fill="#192D43"/>
           </g>
+          <g id="Radio_5">
+            <circle cx="145" cy="28" r="12" fill="#192D43" fill-opacity="0.36"/>
+            <circle cx="145" cy="28" r="9.5" fill="none" stroke="#FFFDF8" stroke-width="1.5"/>
+          </g>
           <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 5</text>
           <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1080</text>
         </g>
 
-        <!-- 图 6：草莓 -->
+        <!-- 图 6：草莓（未选中态，可向下滚动露头） -->
         <g id="Thumb_6" transform="translate(201, 640)">
           <rect x="0.5" y="0.5" width="172" height="161" rx="12" fill="#F8F6F0" stroke="#DDDCD4" stroke-width="1"/>
           <rect x="10" y="10" width="153" height="122" rx="8" fill="#FFFDF8"/>
@@ -195,13 +222,26 @@
             <rect x="44" y="30" width="6" height="6" fill="#FFF365"/>
             <rect x="32" y="46" width="6" height="6" fill="#FFF365"/>
           </g>
+          <g id="Radio_6">
+            <circle cx="145" cy="28" r="12" fill="#192D43" fill-opacity="0.36"/>
+            <circle cx="145" cy="28" r="9.5" fill="none" stroke="#FFFDF8" stroke-width="1.5"/>
+          </g>
           <text x="12" y="150" fill="#192D43" font-size="11.5" font-weight="500" text-anchor="start">图 6</text>
           <text x="161" y="150" fill="#596675" font-size="10.5" font-weight="400" text-anchor="end">1080×1350</text>
         </g>
       </g>
 
-      <!-- 底部安全区指示条 -->
-      <rect x="135" y="826" width="120" height="4" rx="2" fill="#DDDCD4"/>
+      <!-- 底部固定吸底确认操作栏（零重排固定高度 92px：顶部分割线 + 16px 内边距 + 珊瑚色「导入所选图纸」主按钮 + 安全区留白） -->
+      <g id="BottomConfirmBar" data-name="BottomConfirmBar">
+        <rect x="0" y="752" width="390" height="92" fill="#FFFDF8"/>
+        <path d="M0 752.5H390" stroke="#DDDCD4" stroke-width="1"/>
+        <g id="Btn_ConfirmImport" data-name="Btn_ConfirmImport">
+          <rect x="16" y="768" width="358" height="46" rx="12" fill="#F17459"/>
+          <text x="195" y="796.5" fill="#FFFDF8" font-size="15" font-weight="600" text-anchor="middle">导入所选图纸</text>
+        </g>
+        <!-- 底部安全区指示条 -->
+        <rect x="135" y="828" width="120" height="4" rx="2" fill="#DDDCD4"/>
+      </g>
     </g>
   </g>
 </svg>
