@@ -391,7 +391,7 @@
 |---|---|
 | `_build/build.cjs` + `_build/gen-pages.cjs` + `qtt.css / qtt2.css / qtt.js / qtt2.js / xg.js / art.js / art2.js` | 设计源稿生成器：共享样式/部件、页面片段（`pages/`、`partials/`、`img/`、`fonts/`）。**仅在需要重新出图时使用**；本次收尾没有运行 `build.cjs`，69 张 PNG 保持 Opus 5.5 产出原样 |
 | `_build/measure.cjs` | 用本机无头 Chrome 按 390×844 打开全部 8 个模块 69 个源稿，实测关键组件坐标 → `specs/*.json`（69 份）+ `specs/layout-specs.md`。用法：`node _build/measure.cjs` |
-| `_build/gen-review.cjs` | 读取 `pages-meta.cjs`、`tokens.json` 与 69 份 `specs/*.json`，生成 `review.html`（全套 69 页审阅总览，内联数据、手机适配、灯箱与规格抽屉）与 `_build/pages-index.json`。用法：`node _build/gen-review.cjs` |
+| `_build/gen-review.cjs` | 读取 `pages-meta.cjs`、`tokens.json` 与 69 份 `specs/*.json`，生成 `review.html`（全套 69 页审阅总览：桌面网格 + 灯箱；手机 ≤640px 一屏一页沉浸式浏览 + 详情 Bottom Sheet）与 `_build/pages-index.json`。用法：`node _build/gen-review.cjs` |
 | `_build/pages-meta.cjs` | 全套 69 页元数据（中文名、状态标签、交互/还原要点，审阅页与 README 共用） |
 | `_build/pages-index.json` | 69 页 PNG 的尺寸、体积、SHA-256 前 12 位与源稿路径索引 |
 | `proposals/2026-12-17-页面与流程调整提案.md` | A–F 确认记录与受影响产物（只作为需求依据，不发布） |
@@ -403,4 +403,5 @@
 - 发布目录只包含：`index.html`、`00-启动页/` 至 `07-青团团IP/`（全部 69 张 PNG 与 `source/*.html`）、`assets/svg/`、`assets/fonts/`（仅 `LXGWWenKai-splash-subset.woff2`）、`specs/`（69 个 JSON + `layout-specs.md`）、`tokens.json`、`handoff-dev-guide.md`、`README.md`。
 - **发布目录不包含**：`_build/`、`node_modules/`、`_superseded-20261217/`、`batch1-review.html`、`proposals/`。
 - 审阅页依赖的文件路径含中文目录；`review.html` 内所有 `img.src` / `a.href` 均经 `encodeURI(...)`，可在 file:// 与 GitHub Pages（iOS Safari / Android Chrome）直接加载。
+- 审阅页手机窄屏（≤640px）默认进入一屏一页沉浸式浏览：顶部精简模块切换条 + 页码（如 `1/69`），中间满屏高清展示当前页，底部「上一页 / 详情 / 下一页」+ 左右滑动切页；点「详情」才弹 Bottom Sheet 展示标题、状态标签、交互要点、实测坐标 specs 与原图 / HTML 源稿链接。桌面宽屏保留网格总览、红线自检与 Token 速查。
 - 字体说明：启动页使用霞鹜文楷（OFL 可商用）；数字字体按 `tokens.json` 采用随包 Nunito ExtraBold（设计稿渲染以 Arial Rounded MT Bold 示意，字宽差异 ≤ 4%）；UI 字体为 Noto Sans SC。

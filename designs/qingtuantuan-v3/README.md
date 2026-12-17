@@ -9,7 +9,7 @@
 
 | 读者 | 入口 | 用途 |
 |---|---|---|
-| 主人 | [review.html](review.html) | **全套 69 页设计审阅总览入口**（桌面 / 手机浏览器均可）。按 8 个模块分组展示 69 张 3× PNG；点图打开灯箱：手机上方大图、左右滑动或按钮翻页、点击放大原图尺寸、底部可收起「规格与坐标」抽屉，并可新标签打开高清原图 / HTML 源稿。 |
+| 主人 | [review.html](review.html) | **全套 69 页设计审阅总览入口**。桌面宽屏：按 8 个模块分组展示 69 张 3× PNG 的网格总览 + 红线自检 + Token 速查，点图打开灯箱。手机窄屏（≤640px）：默认进入一屏一页沉浸式浏览——顶部精简模块切换条 + 页码（如 1/69），中间满屏高清展示当前页，底部「上一页 / 详情 / 下一页」+ 左右滑动切页；点「详情」才弹出 Bottom Sheet，展示标题、状态标签、交互要点、实测坐标 specs 与原图 / HTML 源稿链接。 |
 | 开发 | [handoff-dev-guide.md](handoff-dev-guide.md) | 1:1 还原手册：全局骨架、公共组件、黏土 3D 高性能实现、固定弹层与软键盘、第 2 批四模块页面规则、青团团 IP 9 表情 / 4 姿势 / 7 微动效参数、90Hz 自测项、资源与构建说明 |
 | 开发 | [tokens.json](tokens.json) | 色值、字号、圆角、间距、黏土阴影层级（含 RN `boxShadow`）、动效时长与曲线、青团团微动效关键帧、性能禁止项 |
 | 开发 | [specs/layout-specs.md](specs/layout-specs.md)、`specs/*.json` | 从最终源稿自动实测的 69 页关键组件 `x/y/w/h`（390×844 dp），由 `node _build/measure.cjs` 生成 |
@@ -117,7 +117,7 @@ PNG 统一为 1170×2532（3×）；每张 `source/*.html` 自包含，可直接
 | 68 | 07-青团团IP | 青团团 IP · 表情与姿势 | [07-ip-expressions.png](07-青团团IP/07-ip-expressions.png) | 9 表情 · 4 姿势 | 9 种表情：开心 happy（默认）/ 眨眼 wink / 专注 focus（拼豆中）/ 惊喜 surprise / 疑惑 puzzled（没找到）/ 困困 sleepy（空）/ 加油 cheer / 撒花 party（完成）/ 担心 worry（出错）；统一 120×110 画布，脸部中心 (60,66)；主视图 96，姿势示例 70；4 个动作姿势：站立 none / 挥手 wave / 举手 cheer / 抱豆 hold；工程资源：assets/svg/mascot/qt-*.svg 共 13 个；表情切换用两张预渲染图 80ms 交叉淡入，不做路径变形 |
 | 69 | 07-青团团IP | 青团团 IP · 微动效 | [07-ip-motion.png](07-青团团IP/07-ip-motion.png) | 7 种动效关键帧 | 呼吸 2400ms 循环 / 眨眼每 3.2s 一次闭眼 120ms / 按下回弹 100ms + 弹簧 / 小跳挪步 900ms 循环（识别中）；挥手 ±18° ×2 / 撒花 1 次 1200ms / 探头 420ms 一次；参数以 tokens.json → motion.mascot 为准，提供等价 Lottie 规格与 RN Animated 参数；只动 transform 与 opacity，transformOrigin 脚底中心 (50%,100%)；同屏最多 1 个循环动效，页面不可见或滚动中暂停，可整体关闭；系统「移除动画」时停在静止帧 |
 
-> 每张图的 SHA-256（前 12 位）、尺寸与体积见 `_build/pages-index.json`；`review.html` 预览抽屉里也会显示。
+> 每张图的 SHA-256（前 12 位）、尺寸与体积见 `_build/pages-index.json`；`review.html` 的详情 / 预览面板里也会显示。
 
 ## A–F 确认口径落地记录（2026-12-17 19:53 主人确认）
 
@@ -140,7 +140,7 @@ PNG 统一为 1170×2532（3×）；每张 `source/*.html` 自包含，可直接
 |---|---|---|
 | 69 页实测坐标 | 通过 | `specs/` 下 69 份 `*.json` 全部非空（无 `05-warehouse-settings.json`）；`specs/layout-specs.md` 覆盖 8 模块 69 页；`measure.cjs` 已扩展为 8 模块并补齐第 2 批 / IP 选择器 |
 | 审阅总览 `review.html` | 通过 | 标题「青团团 V3 · 全套 69 页设计审阅」；统计 69 页 / 8 模块 / 3× PNG；12 条红线自检卡 + Token 速查；无头 Chrome 验证 0 console error、69 张卡片渲染、69/69 图片加载成功无破图 |
-| 手机适配 | 通过 | `viewport-fit=cover`；≤640px 2 列卡片（gap 12）+ 单行横向滚动模块导航 + 卡片图片 `loading="lazy"` / `decoding="async"`；灯箱大图 + 左右按钮 / 滑动切页 + 点击或按钮切 1:1 原图 + 底部可收起规格抽屉 + 新标签打开高清原图 / HTML 源稿；所有含中文目录的 `src` / `href` 经 `encodeURI()` |
+| 手机适配 | 通过 | 桌面保留网格总览（69 张卡片 + 红线自检 + Token 速查）；手机窄屏（≤640px）默认一屏一页沉浸式浏览：顶部精简模块切换条（单行横向滚动）+ 页码（1/69），中间满屏完整展示当前页 3× PNG，底部「上一页 / 详情 / 下一页」+ 左右滑动切页，默认不铺开红线 / 描述 / Token / 小图文字；点「详情」才弹 Bottom Sheet 展示标题、状态标签、交互要点、实测坐标 specs 与「新标签打开高清原图 / 打开 HTML 源稿」链接；卡片图片 `loading="lazy"` / `decoding="async"`（桌面网格），所有含中文目录的 `src` / `href` 经 `encodeURI()`；CDP 390×844 实测 0 console error、页码 / 翻页 / 滑动 / 模块切换 / 详情弹窗均通过 |
 | `handoff-dev-guide.md` | 通过 | 补齐 02 / 03 / 04 页面规则、青团团 IP 9 表情 / 4 姿势 / 7 微动效参数、固定弹层表、资源与构建说明，数值与源稿 / `tokens.json` 对齐 |
 | `README.md` | 通过 | 本文件：69 页逐页对照表、A–F 落地记录、Claude Opus 5.5 产出说明、审阅入口 `review.html` |
 | 红线自检 | 通过 | 大量解释型小字已清除（仅登录页 1 行必要提示；开拼准备已移除「可不连板开始」小字）；首页作品卡无日期；豆仓无搜索；每袋克重在补豆清单顶部；库存记录只展示整体变动量；意见反馈无诊断日志开关；无密码 / 改密入口；视觉语言统一为已拍板 05 抹茶黏土软 3D |
